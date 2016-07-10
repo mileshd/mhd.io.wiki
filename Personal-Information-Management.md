@@ -15,22 +15,22 @@ mhd
    |_ standup
 ```
 
-projects - structured initiatives moving towards or already in production.
+**projects** - structured initiatives moving towards or already in production.
 
-sandbox - testing, learning, experimenting.
+**sandbox** - testing, learning, experimenting.
 
-documents - all originally authored documents.
+**documents** - all originally authored documents.
 
-audiobooks
+**audiobooks**
 
-books
+**books**
 
-courses
+**courses** - any education content, beyond a single book.
 
-music
+**music** - organized into sub directories by artist.
 
-videos
- - movies
- - tv-shows
- - standup
+**videos**
+ - *movies*
+ - *tv-shows*
+ - *standup*
 
