@@ -2,6 +2,7 @@ All information resources will be stored in the `mhd` directory within the compu
 
 ```
 mhd
+|- businesses
 |_ projects
 |_ sandbox
 |_ documents
@@ -14,6 +15,7 @@ mhd
    |_ tv-shows
    |_ standup
 ```
+**businesses** - each business has a sub directory containing all files relating to that businesses. All other directories are for personal files.
 
 **projects** - structured initiatives moving towards or already in production.
 
